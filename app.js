@@ -575,6 +575,9 @@ var currentLang = (function () { try { return localStorage.getItem('site_lang') 
     function closeModal(id) {
         document.getElementById(id).classList.remove('open');
     }
+    function openPrivacyModal() {
+        document.getElementById('privacy-modal').classList.add('open');
+    }
 
     // Contact Modal (문의 유형별 양식: 강의 의뢰 / 플랫폼 개발 / 자유 문의)
     var ctType = null;

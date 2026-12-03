@@ -994,3 +994,13 @@
 .chat-privacy-note { font-size: 11px; line-height: 1.4; color: #868e96; padding: 4px 14px 8px; text-align: center; }
 .chat-retry-btn { display: block; margin: 6px auto 10px; padding: 6px 14px; border-radius: 999px; border: 1px solid #ced4da; background: #fff; color: #212529; font-size: 13px; cursor: pointer; }
 .chat-retry-btn:disabled { opacity: .6; cursor: default; }
+
+  /* 개인정보처리방침 */
+  .privacy-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  .privacy-link:hover { color: var(--lime); }
+  .privacy-body { font-size: 14px; line-height: 1.7; max-height: 70vh; overflow-y: auto; }
+  .privacy-body h4 { margin: 18px 0 6px; font-size: 15px; }
+  .privacy-body ul { margin: 0 0 8px; padding-left: 18px; }
+  .privacy-body li { margin-bottom: 6px; }
+  .privacy-body a { text-decoration: underline; }
+  .privacy-date { margin-top: 18px; opacity: .7; font-size: 12px; }

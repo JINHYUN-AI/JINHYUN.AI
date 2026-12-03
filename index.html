@@ -291,7 +291,7 @@
         <div class="hv-art rise" style="--i:4" aria-hidden="true"><canvas id="net2"></canvas></div>
         <div class="hv-foot rise" style="--i:5">
           <span class="hv-mail" id="footerMail"></span>
-          <div class="copy-r" id="footer-copyright" style="position:relative">© JINHYUN.AI<button class="adm" type="button" onclick="openAdminModal()">ADMIN</button></div>
+          <div class="copy-r" id="footer-copyright" style="position:relative">© JINHYUN.AI · <a href="#" class="privacy-link" onclick="openPrivacyModal();return false;">개인정보처리방침</a><button class="adm" type="button" onclick="openAdminModal()">ADMIN</button></div>
         </div>
       </div>
     </section>
@@ -370,7 +370,7 @@
                         <button type="button" onclick="asShowView('list')" class="btn sm" style="margin-bottom:12px;">← 솔루션 목록으로</button>
                         <p style="margin:0 0 2px;"><b id="as-bot-line"></b></p>
                         <p id="as-chat-sol" style="margin:0 0 6px;font-size:13px;opacity:.8;"></p>
-                        <p style="margin:0 0 10px;font-size:12px;opacity:.65;">AI가 답변해 드립니다. 이용인 이름·연락처·비밀번호는 적지 말아 주세요. 상담 내용은 90일 보관 후 삭제됩니다.</p>
+                        <p style="margin:0 0 10px;font-size:12px;opacity:.65;">AI가 답변해 드립니다. 이용인 이름·연락처·비밀번호는 적지 말아 주세요. 상담 내용은 1년 보관 후 삭제됩니다.</p>
                         <div id="as-chat-log" style="height:260px;overflow-y:auto;border:1px solid rgba(128,128,128,0.35);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:8px;"></div>
                         <form id="as-chat-form" onsubmit="asSendChat(event)" novalidate style="display:flex;gap:8px;margin-top:10px;">
                             <input id="as-chat-input" class="form-input" maxlength="1000" autocomplete="off" placeholder="문제를 적어 주세요" style="flex:1;">
@@ -390,6 +390,49 @@
                     </div>
                     <p id="as-panel-status" style="margin-top:12px;font-size:14px;"></p>
                 </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="privacy-modal" class="modal-overlay">
+        <div class="modal-container" style="max-width: 640px;">
+            <div class="modal-header">
+                <h3>개인정보처리방침</h3>
+                <button class="close-btn" onclick="closeModal('privacy-modal')">&times;</button>
+            </div>
+            <div class="modal-body privacy-body">
+                <p>JINHYUN.AI(이하 "본 사이트")는 이용자의 개인정보를 소중히 다루며, 「개인정보 보호법」에 따라 아래와 같이 처리합니다.</p>
+
+                <h4>1. 수집 항목·이용 목적·보관 기간</h4>
+                <ul>
+                    <li><b>문의하기</b> — 성함·소속, 연락처, 문의 내용 / 문의 확인 및 회신 / <b>접수일로부터 1년</b></li>
+                    <li><b>AI 비서 대화</b> — 입력한 질문과 답변(이용자가 이름·연락처 등을 적으면 함께 기록됨) / 답변 제공 및 서비스 개선 / <b>1년</b></li>
+                    <li><b>AS 상담·접수</b> — 기관명, 이메일, 상담·접수 내용 / AS 지원 / 상담 기록·인증 메일 발송 기록 <b>1년</b>, 로그인 인증 정보는 만료 후 7일 이내 삭제, 접수 이력은 서비스 제공 기간 동안 보관</li>
+                    <li><b>방문 기록</b> — 세션 번호, 기기·OS·브라우저, 언어, 접속 시각, 이용한 메뉴 / 이용 현황 파악 및 서비스 개선 / <b>1년</b></li>
+                    <li><b>프로필 자료 받기</b> — 이용 기록 / 부정 이용 방지 / <b>1년</b></li>
+                </ul>
+                <p>이름·연락처·건강정보 등 민감한 내용은 AI 비서 대화창에 적지 말아 주세요.</p>
+
+                <h4>2. 외부 서비스 이용(처리 위탁·국외 이전)</h4>
+                <ul>
+                    <li><b>Google(Google Workspace, Firebase, Google Chat)</b> — 기록 저장, 문의 접수 알림 전달</li>
+                    <li><b>Google Gemini</b> — AI 비서 질문에 대한 답변 생성(입력한 질문이 전송됨)</li>
+                </ul>
+                <p>위 사업자의 서버는 국외에 있을 수 있으며, 본 사이트는 위 목적 외에는 개인정보를 제3자에게 제공하지 않습니다.</p>
+
+                <h4>3. 파기</h4>
+                <p>보관 기간이 지난 개인정보는 매일 새벽 자동으로 삭제합니다. 이용자의 요청이 있으면 보관 기간 전에도 지체 없이 삭제합니다.</p>
+
+                <h4>4. 이용자의 권리</h4>
+                <p>이용자는 언제든지 개인정보의 열람·정정·삭제·처리정지를 요청할 수 있으며, 아래 책임자에게 연락해 주세요.</p>
+
+                <h4>5. 안전성 확보 조치</h4>
+                <p>관리자 접근 비밀번호 인증, 접근 권한 최소화, 암호화 통신(HTTPS), 기록 자동 파기를 시행합니다.</p>
+
+                <h4>6. 개인정보 보호책임자</h4>
+                <p>장진현 국장 · <a href="mailto:2016235@light4u.kr">2016235@light4u.kr</a></p>
+
+                <p class="privacy-date">시행일: 2026년 12월 3일</p>
             </div>
         </div>
     </div>
@@ -589,7 +632,7 @@
                 </svg>
             </button>
         </div>
-        <div class="chat-privacy-note">입력한 질문은 답변을 위해 구글 AI(Gemini)로 전송되며, 질문과 답변 기록은 90일 보관 후 삭제됩니다. 이름·연락처·건강정보 등 개인정보는 입력하지 마세요.</div>
+        <div class="chat-privacy-note">입력한 질문은 답변을 위해 구글 AI(Gemini)로 전송되며, 질문과 답변 기록은 1년 보관 후 삭제됩니다. 이름·연락처·건강정보 등 개인정보는 입력하지 마세요.</div>
     </div>
 
     <!-- 프로파일 받기: 임시 비밀번호 입력 -->
