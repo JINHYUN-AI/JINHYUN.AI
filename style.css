@@ -493,6 +493,7 @@
   .home-mid { align-self: center; display: flex; flex-direction: column; gap: clamp(10px, 2.2cqh, 26px); min-height: 0; }
   .greet { font: 700 clamp(15px, 1.5cqw, 26px)/1.35 var(--f-body); letter-spacing: -.02em; color: var(--lime); }
   .greet b { color: var(--fg); font-weight: 900; }
+  .greet .phd { color: var(--fg-40); font-weight: 700; }
   .home .quote { font-size: clamp(34px, 6.8cqw, 124px); max-width: 15em; min-height: 0; }
   .home .body-lg { max-width: 56ch; }
   .home-foot { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(16px, 3cqw, 56px); align-items: end; border-top: 1px solid var(--line); padding-top: 18px; }
